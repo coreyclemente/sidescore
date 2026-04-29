@@ -72,7 +72,7 @@
   }
 
   function formatHours(hours) {
-    return (Math.round(hours * 100) / 100) + "h";
+    return parseFloat(hours.toFixed(1)) + "h";
   }
 
   function debounce(fn, delay) {
