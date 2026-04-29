@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "SideScore",
   "version": "1.0.0",
-  "description": "Displays total story points per column on classic Jira boards",
+  "description": "Displays total story points or time estimates per column on Jira boards",
   "content_scripts": [
     {
       "matches": [
